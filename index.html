@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Car Wash — Premium Car Care &amp; Detailing</title>
+  <meta name="description" content="Elite Car Wash delivers careful exterior washing, interior cleaning, waxing, and paint polishing for a spotless, showroom finish.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="script.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Elite Car Wash home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Elite Car Wash</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">Book a Wash</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <!-- To use a real driving video clip later, replace .hero-reel with:
+           <video class="hero-img" src="images/hero.mp4" autoplay muted loop playsinline poster="images/hero.jpg"></video> -->
+      <div class="hero-reel" aria-hidden="true">
+        <img
+          class="hero-img hero-layer-before"
+          src="images/wash-before.jpg"
+          alt=""
+          width="1280"
+          height="720"
+          fetchpriority="high"
+        >
+        <div class="hero-layer-after">
+          <img
+            class="hero-img"
+            src="images/wash-after.jpg"
+            alt="Silver sedan transforming from dusty and dirty to freshly washed and gleaming"
+            width="1280"
+            height="720"
+            fetchpriority="high"
+          >
+        </div>
+        <div class="hero-sweep"></div>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow reveal">Premium care for every drive</p>
+        <h1 class="hero-title reveal">Spotless finish, handled with real care.</h1>
+        <p class="hero-copy reveal">
+          Thoughtful exterior washing, deep interior cleaning, protective waxing, and precision paint polishing — tailored to keep your vehicle looking its best.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#contact">Book Your Wash</a>
+          <a class="btn btn-ghost" href="#services">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Prices -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services &amp; Pricing</p>
+          <h2>Transparent care packages for every vehicle</h2>
+          <p class="section-sub">
+            Prices shown are <strong>editable example placeholders</strong> for standard sedans. Final quotes may vary by vehicle size and condition.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <h3>Exterior Wash</h3>
+              <p class="price">₹499<span class="price-note">placeholder</span></p>
+            </div>
+            <p class="service-desc">A thorough hand wash that safely lifts road grime and restores crisp exterior clarity.</p>
+            <ul class="feature-list">
+              <li>pH-neutral snow foam pre-soak</li>
+              <li>Gentle two-bucket hand wash</li>
+              <li>Wheels, tires &amp; arches cleaned</li>
+              <li>Spot-free microfiber dry &amp; tire dressing</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Exterior Wash">Book Exterior Wash</a>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <h3>Interior Clean</h3>
+              <p class="price">₹799<span class="price-note">placeholder</span></p>
+            </div>
+            <p class="service-desc">A deep cabin refresh that removes dust, crumbs, and smudges from every surface.</p>
+            <ul class="feature-list">
+              <li>Full cabin, mat &amp; trunk vacuum</li>
+              <li>Dashboard, console &amp; door panels wiped</li>
+              <li>Streak-free interior glass cleaning</li>
+              <li>Cup holders, vents &amp; trim detailed</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Interior Clean">Book Interior Clean</a>
+          </article>
+
+          <article class="card service-card is-popular reveal">
+            <span class="badge">Most Popular</span>
+            <div class="service-top">
+              <h3>Full-Service Wash</h3>
+              <p class="price">₹1,199<span class="price-note">placeholder</span></p>
+            </div>
+            <p class="service-desc">Our complete inside-and-out reset, combining careful hand washing with full cabin care.</p>
+            <ul class="feature-list">
+              <li>Everything in Exterior Wash</li>
+              <li>Everything in Interior Clean</li>
+              <li>Door jambs &amp; fuel flap wiped clean</li>
+              <li>Exterior glass &amp; mirror finish</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#contact" data-select-service="Full-Service Wash">Book Full-Service</a>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <h3>Premium Wash &amp; Wax</h3>
+              <p class="price">₹1,899<span class="price-note">placeholder</span></p>
+            </div>
+            <p class="service-desc">Complete full-service care topped with durable protective wax for deeper gloss and water beading.</p>
+            <ul class="feature-list">
+              <li>Everything in Full-Service Wash</li>
+              <li>Decontamination clay-bar treatment</li>
+              <li>Hand-applied protective carnauba/sealant wax</li>
+              <li>UV trim &amp; tire finish</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Premium Wash & Wax">Book Wash &amp; Wax</a>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <h3>Polishing</h3>
+              <p class="price">₹3,999<span class="price-note">placeholder</span></p>
+            </div>
+            <p class="service-desc">Machine paint refinement designed to soften light swirls, haze, and dullness for mirror depth.</p>
+            <ul class="feature-list">
+              <li>Thorough wash &amp; surface decontamination</li>
+              <li>Single-stage machine polish</li>
+              <li>Light swirl &amp; oxidation reduction</li>
+              <li>Protective sealant finish</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Polishing">Enquire About Polishing</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before & After Showcase -->
+    <section class="section section-dark" id="before-after">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow-light">Before &amp; After</p>
+          <h2>See the difference up close</h2>
+          <p class="section-sub">
+            Drag either slider or use your keyboard arrow keys to compare before and after results. Sample placeholder imagery shown below.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <figure class="compare-block reveal">
+            <figcaption class="compare-header">
+              <div>
+                <h3>Washing</h3>
+                <p>Lifting stubborn road film, dust, and wheel buildup for a crisp, spotless finish.</p>
+              </div>
+              <span class="compare-pill">Drag to compare</span>
+            </figcaption>
+            <div class="compare" style="--pos: 50%;">
+              <img
+                class="compare-img"
+                src="images/wash-after.jpg"
+                alt="After washing: spotless, gleaming silver sedan with shiny clean wheels in a bright wash bay"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+              <div class="compare-before">
+                <img
+                  class="compare-img"
+                  src="images/wash-before.jpg"
+                  alt="Before washing: the same silver sedan covered in road dirt, mud splashes, and brake dust"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                >
+              </div>
+              <span class="compare-label label-before" aria-hidden="true">Before</span>
+              <span class="compare-label label-after" aria-hidden="true">After</span>
+              <div class="compare-divider" aria-hidden="true">
+                <span class="compare-handle">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </span>
+              </div>
+              <input
+                class="compare-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare before and after washing"
+              >
+            </div>
+          </figure>
+
+          <figure class="compare-block reveal">
+            <figcaption class="compare-header">
+              <div>
+                <h3>Polishing</h3>
+                <p>Refining dull, swirl-marked clear coat into crisp, mirror-like reflections.</p>
+              </div>
+              <span class="compare-pill">Drag to compare</span>
+            </figcaption>
+            <div class="compare" style="--pos: 50%;">
+              <img
+                class="compare-img"
+                src="images/polish-after.jpg"
+                alt="After polishing: deep navy car paint with crisp mirror-like reflections and no swirl marks"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+              <div class="compare-before">
+                <img
+                  class="compare-img"
+                  src="images/polish-before.jpg"
+                  alt="Before polishing: the same deep navy car paint showing dull haze, light scratches, and swirl marks"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                >
+              </div>
+              <span class="compare-label label-before" aria-hidden="true">Before</span>
+              <span class="compare-label label-after" aria-hidden="true">After</span>
+              <div class="compare-divider" aria-hidden="true">
+                <span class="compare-handle">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </span>
+              </div>
+              <input
+                class="compare-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare before and after polishing"
+              >
+            </div>
+          </figure>
+
+          <figure class="compare-block reveal">
+            <figcaption class="compare-header">
+              <div>
+                <h3>Interior Clean</h3>
+                <p>Deep vacuuming and careful surface detailing to remove dust, smudges, and buildup.</p>
+              </div>
+              <span class="compare-pill">Drag to compare</span>
+            </figcaption>
+            <div class="compare" style="--pos: 50%;">
+              <img
+                class="compare-img"
+                src="images/interior-after.jpg"
+                alt="After interior clean: spotless dark sedan cabin with clean dashboard, console, seats, and carpets"
+                width="1280"
+                height="720"
+                loading="lazy"
+              >
+              <div class="compare-before">
+                <img
+                  class="compare-img"
+                  src="images/interior-before.jpg"
+                  alt="Before interior clean: the same sedan cabin showing dust on the dashboard, crumbs, stains, and messy floor mats"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                >
+              </div>
+              <span class="compare-label label-before" aria-hidden="true">Before</span>
+              <span class="compare-label label-after" aria-hidden="true">After</span>
+              <div class="compare-divider" aria-hidden="true">
+                <span class="compare-handle">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </span>
+              </div>
+              <input
+                class="compare-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare before and after interior clean"
+              >
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section section-muted" id="why-us">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2>Built around trust, not shortcuts</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card reveal">
+            <div class="benefit-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <h3>Trained Professionals</h3>
+            </div>
+            <p>Every vehicle is washed and finished by careful technicians who respect modern paint and trim.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+              <h3>Quality Products</h3>
+            </div>
+            <p>pH-neutral shampoos, clean microfiber towels, and paint-safe waxes designed for lasting gloss.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <h3>Attention to Detail</h3>
+            </div>
+            <p>Wheels, door jambs, glass edges, and cabin creases receive the same focus as the main panels.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <h3>Convenient Booking</h3>
+            </div>
+            <p>Choose the package that suits your week and request a time slot without back-and-forth.</p>
+          </div>
+
+          <div class="benefit-card reveal">
+            <div class="benefit-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+              <h3>Reliable Service</h3>
+            </div>
+            <p>Clear pricing, honest turnaround times, and consistent results every single visit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img
+            src="images/about.jpg"
+            alt="Elite Car Wash detailer carefully buffing a dark blue car door with a clean aqua microfiber towel"
+            width="1200"
+            height="900"
+            loading="lazy"
+          >
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">About Elite Car Wash</p>
+          <h2>A calmer, more careful standard of car care</h2>
+          <p>
+            Elite Car Wash was built around a simple idea: your car shouldn’t have to go through harsh brushes or rushed queues to look freshly detailed. We take the time to clean thoroughly, protect delicate finishes, and hand the keys back with a result you genuinely notice.
+          </p>
+          <p>
+            Whether it’s a quick weekly exterior wash, a deep family-car interior reset, or a careful single-stage polish, our process stays methodical, tidy, and transparent from drop-off to pickup.
+          </p>
+          <p class="edit-note">
+            Serving <strong>V. Kallahalli, Volagerekallahalli, Bengaluru</strong> and nearby neighborhoods — open every day from 8:00 AM to 8:00 PM.
+          </p>
+          <a class="btn btn-primary" href="#contact">Schedule Your Visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (clearly labeled editable sample quotes) -->
+    <section class="section section-muted" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Driver Feedback</p>
+          <h2 id="reviews-heading">What customers say</h2>
+          <p class="section-sub">Rated <strong>4.9 / 5</strong> on Google across 19 reviews — here is feedback from recent 5-star visits.</p>
+        </div>
+        <div class="reviews-grid">
+          <blockquote class="card review-card reveal">
+            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p>“Excellent service for my EV car and bike. They both came out as good as new. People are well mannered and take instructions very seriously to make sure customers go out with a smile on their faces. Highly recommended this place. Thank you.”</p>
+            <footer>— <strong>Vinay Kallakurchi</strong>, Google Review</footer>
+          </blockquote>
+          <blockquote class="card review-card reveal">
+            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p>“Had a great experience at Elite Car Spa! The staff is polite, the foam wash left my car spotless and shiny, and the service was quick without any issues. Definitely recommended if you want a reliable and neat wash for your car.”</p>
+            <footer>— <strong>Deepak Nagpal</strong>, Google Review</footer>
+          </blockquote>
+          <blockquote class="card review-card reveal">
+            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p>“Took my XUV700 here for a complete wash, and I’m thoroughly impressed! The XUV has a lot of surface area and tight spots around the body panels, but the crew paid attention to every detail—from the foam wash to interior cleaning and tire dressing. No water spots left behind and the cabin feels fresh and dust-free. Prompt and professional service. Will definitely be bringing my car back regularly!”</p>
+            <footer>— <strong>Arun Kumar</strong>, Google Review</footer>
+          </blockquote>
+          <blockquote class="card review-card reveal">
+            <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+            <p>“Amazing Service. Neat work. Nothing to complain. Had a great experience.”</p>
+            <footer>— <strong>CA Tejas Raichurkar</strong>, Google Review</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location, Hours & Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Location &amp; Contact</p>
+          <h2>Book a wash or ask a question</h2>
+          <p class="section-sub">
+            Visit us at V. Kallahalli Main Rd, Bengaluru — listed on Google Maps as <strong>Elite Car Spa</strong>.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="card info-card">
+              <dl class="info-list">
+                <div>
+                  <dt>Address</dt>
+                  <dd>V. Kallahalli Main Rd, near Sthiira Sports, near PSR ASTER Apartment, V. Kallahalli, Volagerekallahalli, Bengaluru, Karnataka 562125</dd>
+                </div>
+                <div>
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+919980434545">099804 34545</a></dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:hello@elitecarwash.example">[hello@elitecarwash.example]</a></dd>
+                </div>
+                <div>
+                  <dt>Opening Hours</dt>
+                  <dd>
+                    Mon – Sun: 8:00 AM – 8:00 PM
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="map-embed-wrap">
+                <iframe
+                  title="Map showing Elite Car Spa at V. Kallahalli Main Rd, Bengaluru"
+                  src="https://www.google.com/maps?q=12.8806763,77.7717506&amp;z=16&amp;output=embed"
+                  width="600"
+                  height="260"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="map-actions">
+                <a class="btn btn-outline btn-sm" href="https://maps.app.goo.gl/eE71NUG9s73z48Jb8" target="_blank" rel="noopener noreferrer">
+                  Get Directions
+                </a>
+                <span class="service-area">Walk-ins welcome across V. Kallahalli, Volagerekallahalli &amp; nearby Bengaluru areas.</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="booking-form" novalidate>
+            <h3>Request a booking</h3>
+            <p class="form-intro">Static preview form — no data is sent until connected to a booking backend or form service.</p>
+
+            <div class="field">
+              <label for="name">Full name <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Alex Morgan">
+            </div>
+
+            <div class="field">
+              <label for="contact-detail">Phone or email <span aria-hidden="true">*</span></label>
+              <input id="contact-detail" name="contact" type="text" required placeholder="099804 34545 or you@example.com">
+            </div>
+
+            <div class="field">
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option value="Exterior Wash">Exterior Wash (₹499 placeholder)</option>
+                <option value="Interior Clean">Interior Clean (₹799 placeholder)</option>
+                <option value="Full-Service Wash" selected>Full-Service Wash (₹1,199 placeholder)</option>
+                <option value="Premium Wash & Wax">Premium Wash &amp; Wax (₹1,899 placeholder)</option>
+                <option value="Polishing">Polishing (₹3,999 placeholder)</option>
+                <option value="General Enquiry">General Enquiry</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message or preferred time</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us your vehicle type, preferred day, or any special notes."></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit">Preview Booking Request</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-band">
+      <div class="container cta-inner reveal">
+        <div>
+          <h2>Ready for a spotless drive?</h2>
+          <p>Choose a care package and lock in a time that fits your schedule.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#contact">Book a Wash</a>
+          <a class="btn btn-ghost" href="#services">View Prices</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-light" href="#top">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Elite Car Wash</span>
+        </a>
+        <p class="footer-copy">Careful exterior washing, interior cleaning, waxing, and polishing with clear pricing and genuine attention to detail.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact &amp; Hours</h4>
+        <ul class="footer-links">
+          <li>V. Kallahalli Main Rd, Bengaluru 562125</li>
+          <li><a href="tel:+919980434545">099804 34545</a></li>
+          <li><a href="mailto:hello@elitecarwash.example">[hello@elitecarwash.example]</a></li>
+          <li>Mon – Sun: 8:00 AM – 8:00 PM</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow</h4>
+        <ul class="footer-links">
+          <li><a href="#contact">Instagram (placeholder)</a></li>
+          <li><a href="#contact">Facebook (placeholder)</a></li>
+          <li><a href="https://maps.app.goo.gl/eE71NUG9s73z48Jb8" target="_blank" rel="noopener noreferrer">Google Reviews (4.9 ★)</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Elite Car Wash. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
