@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <script src="script.js?v=5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -47,19 +47,19 @@
       <div class="hero-reel" aria-hidden="true">
         <img
           class="hero-img hero-layer-before"
-          src="images/wash-before.jpg"
+          src="images/hero-before.jpg"
           alt=""
-          width="1280"
-          height="720"
+          width="1600"
+          height="900"
           fetchpriority="high"
         >
         <div class="hero-layer-after">
           <img
             class="hero-img"
-            src="images/wash-after.jpg"
-            alt="Silver sedan transforming from dusty and dirty to freshly washed and gleaming"
-            width="1280"
-            height="720"
+            src="images/hero-after.jpg"
+            alt="Mahindra Thar transforming from muddy and dusty to freshly washed and gleaming inside an indoor detailing bay"
+            width="1600"
+            height="900"
             fetchpriority="high"
           >
         </div>
@@ -84,88 +84,193 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Services &amp; Pricing</p>
-          <h2>Transparent care packages for every vehicle</h2>
+          <h2>Care packages by vehicle type</h2>
           <p class="section-sub">
-            Prices shown are <strong>editable example placeholders</strong> for standard sedans. Final quotes may vary by vehicle size and condition.
+            Select your vehicle below to view exact Google Business rates and request instant booking on WhatsApp.
           </p>
         </div>
 
-        <div class="services-grid">
+        <div class="vehicle-tabs reveal" role="tablist" aria-label="Select vehicle type">
+          <button class="vehicle-tab is-active" type="button" role="tab" aria-selected="true" data-vehicle="hatchback">Hatchback</button>
+          <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="sedan">Sedan</button>
+          <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="compact-suv">Compact SUV</button>
+          <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="suv">SUV</button>
+          <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="luxury">Luxury Car</button>
+          <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="two-wheeler">2-Wheeler</button>
+        </div>
+
+        <!-- Car Services (Hatchback / Sedan / Compact SUV / SUV / Luxury) -->
+        <div class="services-grid services-grid-3" id="car-services">
           <article class="card service-card reveal">
             <div class="service-top">
-              <h3>Exterior Wash</h3>
-              <p class="price">₹499<span class="price-note">placeholder</span></p>
+              <h3>Foam Washing</h3>
+              <p class="price" data-price-key="foam">Ask Quote<span class="price-note" data-vehicle-label>Hatchback</span></p>
             </div>
-            <p class="service-desc">A thorough hand wash that safely lifts road grime and restores crisp exterior clarity.</p>
+            <p class="service-desc">Complete exterior foam wash paired with interior vacuuming and crisp trim finish.</p>
             <ul class="feature-list">
-              <li>pH-neutral snow foam pre-soak</li>
-              <li>Gentle two-bucket hand wash</li>
-              <li>Wheels, tires &amp; arches cleaned</li>
-              <li>Spot-free microfiber dry &amp; tire dressing</li>
+              <li>Interior Vacuuming</li>
+              <li>Dashboard Polishing</li>
+              <li>Floor Mat Washing</li>
+              <li>Body Foam Washing</li>
+              <li>Tyre Polishing</li>
+              <li>Rim Polishing</li>
             </ul>
-            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Exterior Wash">Book Exterior Wash</a>
+            <p class="addon-note"><strong>Add-ons:</strong> Rat Repellent Spray · Diesel Spray</p>
+            <a class="btn btn-outline btn-block" data-wa-service="Foam Washing" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Foam+Washing+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Get Quote on WhatsApp</a>
           </article>
 
           <article class="card service-card reveal">
             <div class="service-top">
-              <h3>Interior Clean</h3>
-              <p class="price">₹799<span class="price-note">placeholder</span></p>
+              <h3>Deep Cleaning &amp; Upholstery</h3>
+              <p class="price" data-price-key="deep">Ask Quote<span class="price-note" data-vehicle-label>Hatchback</span></p>
             </div>
-            <p class="service-desc">A deep cabin refresh that removes dust, crumbs, and smudges from every surface.</p>
+            <p class="service-desc">Thorough cabin restoration targeting stains, trapped dust, seats, vents, and roof liner.</p>
             <ul class="feature-list">
-              <li>Full cabin, mat &amp; trunk vacuum</li>
-              <li>Dashboard, console &amp; door panels wiped</li>
-              <li>Streak-free interior glass cleaning</li>
-              <li>Cup holders, vents &amp; trim detailed</li>
+              <li>Vacuum &amp; Air Cleaning</li>
+              <li>Seat Stain Removal</li>
+              <li>Seat Upholstery Cleaning</li>
+              <li>AC Vents Cleaning</li>
+              <li>Roof Liner Cleaning &amp; Stain Removal</li>
+              <li>Dashboard &amp; Door Panel Cleaning</li>
             </ul>
-            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Interior Clean">Book Interior Clean</a>
+            <a class="btn btn-outline btn-block" data-wa-service="Deep Cleaning & Upholstery" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Deep+Cleaning+%26+Upholstery+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Get Quote on WhatsApp</a>
           </article>
 
           <article class="card service-card is-popular reveal">
-            <span class="badge">Most Popular</span>
+            <span class="badge">Full Shine</span>
             <div class="service-top">
-              <h3>Full-Service Wash</h3>
-              <p class="price">₹1,199<span class="price-note">placeholder</span></p>
+              <h3>Polishing &amp; Waxing</h3>
+              <p class="price" data-price-key="polish">₹3,500<span class="price-note" data-vehicle-label>Hatchback</span></p>
             </div>
-            <p class="service-desc">Our complete inside-and-out reset, combining careful hand washing with full cabin care.</p>
+            <p class="service-desc">Foam wash, interior refresh, liquid polish, minor scratch reduction, and protective wax finish.</p>
             <ul class="feature-list">
-              <li>Everything in Exterior Wash</li>
-              <li>Everything in Interior Clean</li>
-              <li>Door jambs &amp; fuel flap wiped clean</li>
-              <li>Exterior glass &amp; mirror finish</li>
+              <li>Foam Washing &amp; Floor Mat Washing</li>
+              <li>Exterior Body Liquid Polishing</li>
+              <li>Minor Scratch Removal</li>
+              <li>Exterior Body Wax Polishing</li>
+              <li>Interior Vacuuming &amp; Dashboard Polish</li>
+              <li>Tyre &amp; Rim Polishing</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="#contact" data-select-service="Full-Service Wash">Book Full-Service</a>
+            <a class="btn btn-primary btn-block" data-wa-service="Polishing & Waxing" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Polishing+%26+Waxing+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
           </article>
+        </div>
 
-          <article class="card service-card reveal">
+        <!-- 2-Wheeler Services (shown when 2-Wheeler tab is selected) -->
+        <div class="bike-panel" id="bike-services" hidden>
+          <article class="card service-card is-popular reveal is-visible">
+            <span class="badge">2-Wheeler</span>
             <div class="service-top">
-              <h3>Premium Wash &amp; Wax</h3>
-              <p class="price">₹1,899<span class="price-note">placeholder</span></p>
+              <h3>Bike Foam Wash</h3>
+              <p class="price">Ask Quote<span class="price-note">2-Wheeler</span></p>
             </div>
-            <p class="service-desc">Complete full-service care topped with durable protective wax for deeper gloss and water beading.</p>
+            <p class="service-desc">Careful foam wash for bikes and scooters with optional chain and underbody care add-ons.</p>
             <ul class="feature-list">
-              <li>Everything in Full-Service Wash</li>
-              <li>Decontamination clay-bar treatment</li>
-              <li>Hand-applied protective carnauba/sealant wax</li>
-              <li>UV trim &amp; tire finish</li>
+              <li>Foam Wash</li>
+              <li>Add-on: Diesel Spray</li>
+              <li>Add-on: Chain Lube Spray</li>
             </ul>
-            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Premium Wash & Wax">Book Wash &amp; Wax</a>
+            <a class="btn btn-primary btn-block" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+a+2-Wheeler+Foam+Wash" target="_blank" rel="noopener noreferrer">Get Quote on WhatsApp</a>
           </article>
+        </div>
 
-          <article class="card service-card reveal">
-            <div class="service-top">
-              <h3>Polishing</h3>
-              <p class="price">₹3,999<span class="price-note">placeholder</span></p>
+        <!-- Monthly Subscription Car Wash Plans -->
+        <div class="subs-block reveal" id="subscriptions">
+          <div class="subs-head">
+            <div>
+              <h3>Monthly Subscription Car Wash Plans</h3>
+              <p class="section-sub">Keep your vehicle looking its best, every day — at a better value. Selected vehicle: <strong id="subs-vehicle-label">Hatchback</strong></p>
             </div>
-            <p class="service-desc">Machine paint refinement designed to soften light swirls, haze, and dullness for mirror depth.</p>
-            <ul class="feature-list">
-              <li>Thorough wash &amp; surface decontamination</li>
-              <li>Single-stage machine polish</li>
-              <li>Light swirl &amp; oxidation reduction</li>
-              <li>Protective sealant finish</li>
-            </ul>
-            <a class="btn btn-outline btn-block" href="#contact" data-select-service="Polishing">Enquire About Polishing</a>
-          </article>
+          </div>
+
+          <div class="subs-grid">
+            <article class="card sub-card">
+              <div class="service-top">
+                <div>
+                  <h4>Basic</h4>
+                  <p class="sub-meta">4 Washes · Valid 60 days</p>
+                </div>
+                <p class="price" data-sub-price="basic">₹1,800</p>
+              </div>
+              <p class="service-desc">Lowest commitment — best for occasional regular customers.</p>
+              <a class="btn btn-outline btn-block" data-wa-plan="Basic (4 Washes)" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27m+interested+in+the+Basic+(4+Washes)+subscription+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Choose Basic</a>
+            </article>
+
+            <article class="card sub-card is-popular">
+              <span class="badge">Most Popular</span>
+              <div class="service-top">
+                <div>
+                  <h4>Standard</h4>
+                  <p class="sub-meta">8 Washes · Valid 120 days</p>
+                </div>
+                <p class="price" data-sub-price="standard">₹3,400</p>
+              </div>
+              <p class="service-desc">Better value than Basic — suitable for daily commuters and family vehicles.</p>
+              <a class="btn btn-primary btn-block" data-wa-plan="Standard (8 Washes)" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27m+interested+in+the+Standard+(8+Washes)+subscription+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Choose Standard</a>
+            </article>
+
+            <article class="card sub-card">
+              <div class="service-top">
+                <div>
+                  <h4>Premium</h4>
+                  <p class="sub-meta">12 Washes · Valid 180 days</p>
+                </div>
+                <p class="price" data-sub-price="premium">₹4,800</p>
+              </div>
+              <p class="service-desc">Highest discount — suitable for frequently driven vehicles.</p>
+              <a class="btn btn-outline btn-block" data-wa-plan="Premium (12 Washes)" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27m+interested+in+the+Premium+(12+Washes)+subscription+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Choose Premium</a>
+            </article>
+          </div>
+
+          <div class="rate-table-wrap">
+            <table class="rate-table">
+              <caption class="sr-only">Monthly subscription car wash pricing in Indian Rupees</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Vehicle Type</th>
+                  <th scope="col">Basic (4 Washes)</th>
+                  <th scope="col">Standard (8 Washes)</th>
+                  <th scope="col">Premium (12 Washes)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-row-vehicle="hatchback">
+                  <th scope="row">Hatchback</th>
+                  <td>₹1,800</td>
+                  <td>₹3,400</td>
+                  <td>₹4,800</td>
+                </tr>
+                <tr data-row-vehicle="sedan">
+                  <th scope="row">Sedan</th>
+                  <td>₹2,200</td>
+                  <td>₹4,100</td>
+                  <td>₹5,800</td>
+                </tr>
+                <tr data-row-vehicle="compact-suv">
+                  <th scope="row">Compact SUV</th>
+                  <td>₹2,500</td>
+                  <td>₹4,800</td>
+                  <td>₹6,700</td>
+                </tr>
+                <tr data-row-vehicle="suv">
+                  <th scope="row">SUV</th>
+                  <td>₹2,900</td>
+                  <td>₹5,400</td>
+                  <td>₹7,700</td>
+                </tr>
+                <tr data-row-vehicle="luxury">
+                  <th scope="row">Luxury Car</th>
+                  <td colspan="3">Custom quote — enquire on WhatsApp</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <ul class="terms-list">
+            <li>Each subscription is valid for the stated period from the activation date.</li>
+            <li>Wash credits are non-transferable, cannot be carried forward, and unused washes expire after the validity period (no extension).</li>
+            <li>Applicable only for the registered vehicle and vehicle category.</li>
+            <li>Extra washes are charged at the applicable subscriber rate or walk-in rate; interior cleaning, polishing, waxing &amp; detailing are available at additional cost.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -181,8 +286,29 @@
           </p>
         </div>
 
-        <div class="compare-grid">
-          <figure class="compare-block reveal">
+        <div class="compare-pager reveal" role="group" aria-label="Before and after showcase navigation">
+          <div class="compare-tabs" role="tablist" aria-label="Choose comparison category">
+            <button class="compare-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="compare-washing" id="tab-washing" data-compare-index="0">Washing</button>
+            <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-polishing" id="tab-polishing" data-compare-index="1">Polishing</button>
+            <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-interior" id="tab-interior" data-compare-index="2">Interior Clean</button>
+          </div>
+          <div class="compare-arrows">
+            <button class="compare-arrow" type="button" data-compare-step="-1" aria-label="Previous comparison">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <span class="compare-counter" id="compare-counter" aria-live="polite">1 / 3</span>
+            <button class="compare-arrow" type="button" data-compare-step="1" aria-label="Next comparison">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="compare-grid" id="compare-carousel">
+          <figure class="compare-block is-active reveal" id="compare-washing" role="tabpanel" aria-labelledby="tab-washing">
             <figcaption class="compare-header">
               <div>
                 <h3>Washing</h3>
@@ -193,19 +319,19 @@
             <div class="compare" style="--pos: 50%;">
               <img
                 class="compare-img"
-                src="images/wash-after.jpg"
-                alt="After washing: spotless, gleaming silver sedan with shiny clean wheels in a bright wash bay"
-                width="1280"
-                height="720"
+                src="images/hero-after.jpg"
+                alt="After washing: spotless, gleaming dark grey Mahindra Thar inside a bright indoor detailing bay"
+                width="1600"
+                height="900"
                 loading="lazy"
               >
               <div class="compare-before">
                 <img
                   class="compare-img"
-                  src="images/wash-before.jpg"
-                  alt="Before washing: the same silver sedan covered in road dirt, mud splashes, and brake dust"
-                  width="1280"
-                  height="720"
+                  src="images/hero-before.jpg"
+                  alt="Before washing: the same dark grey Mahindra Thar covered in mud splashes, dust, and wheel grime"
+                  width="1600"
+                  height="900"
                   loading="lazy"
                 >
               </div>
@@ -232,7 +358,7 @@
             </div>
           </figure>
 
-          <figure class="compare-block reveal">
+          <figure class="compare-block reveal" id="compare-polishing" role="tabpanel" aria-labelledby="tab-polishing" hidden>
             <figcaption class="compare-header">
               <div>
                 <h3>Polishing</h3>
@@ -282,7 +408,7 @@
             </div>
           </figure>
 
-          <figure class="compare-block reveal">
+          <figure class="compare-block reveal" id="compare-interior" role="tabpanel" aria-labelledby="tab-interior" hidden>
             <figcaption class="compare-header">
               <div>
                 <h3>Interior Clean</h3>
@@ -410,8 +536,8 @@
       <div class="container about-grid">
         <div class="about-media reveal">
           <img
-            src="images/about.jpg"
-            alt="Elite Car Wash detailer carefully buffing a dark blue car door with a clean aqua microfiber towel"
+            src="images/about.jpg?v=2"
+            alt="Elite Car Wash Indian detailer carefully buffing a dark grey SUV door with a clean aqua microfiber towel"
             width="1200"
             height="900"
             loading="lazy"
@@ -438,7 +564,7 @@
     <section class="section section-muted" aria-labelledby="reviews-heading">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow">Driver Feedback</p>
+          <p class="eyebrow">Customer Feedback</p>
           <h2 id="reviews-heading">What customers say</h2>
           <p class="section-sub">Rated <strong>4.9 / 5</strong> on Google across 19 reviews — here is feedback from recent 5-star visits.</p>
         </div>
@@ -522,40 +648,32 @@
             </div>
           </div>
 
-          <form class="card contact-form reveal" id="booking-form" novalidate>
-            <h3>Request a booking</h3>
-            <p class="form-intro">Static preview form — no data is sent until connected to a booking backend or form service.</p>
-
-            <div class="field">
-              <label for="name">Full name <span aria-hidden="true">*</span></label>
-              <input id="name" name="name" type="text" autocomplete="name" required placeholder="Alex Morgan">
+          <div class="card whatsapp-card reveal">
+            <h3>Book directly on WhatsApp</h3>
+            <p class="form-intro">
+              Skip the form — message us directly on WhatsApp for quick slot confirmation, pricing for your car model, or any questions.
+            </p>
+            <ul class="feature-list">
+              <li>Share your vehicle model &amp; preferred package</li>
+              <li>Pick a convenient time (Mon – Sun, 8:00 AM – 8:00 PM)</li>
+              <li>Get instant confirmation from our team</li>
+            </ul>
+            <div class="whatsapp-actions">
+              <a
+                class="btn btn-whatsapp btn-block"
+                href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Chat on WhatsApp
+              </a>
+              <a class="btn btn-outline btn-block" href="tel:+919980434545">Call 099804 34545</a>
             </div>
-
-            <div class="field">
-              <label for="contact-detail">Phone or email <span aria-hidden="true">*</span></label>
-              <input id="contact-detail" name="contact" type="text" required placeholder="099804 34545 or you@example.com">
-            </div>
-
-            <div class="field">
-              <label for="service">Service</label>
-              <select id="service" name="service">
-                <option value="Exterior Wash">Exterior Wash (₹499 placeholder)</option>
-                <option value="Interior Clean">Interior Clean (₹799 placeholder)</option>
-                <option value="Full-Service Wash" selected>Full-Service Wash (₹1,199 placeholder)</option>
-                <option value="Premium Wash & Wax">Premium Wash &amp; Wax (₹1,899 placeholder)</option>
-                <option value="Polishing">Polishing (₹3,999 placeholder)</option>
-                <option value="General Enquiry">General Enquiry</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="message">Message or preferred time</label>
-              <textarea id="message" name="message" rows="4" placeholder="Tell us your vehicle type, preferred day, or any special notes."></textarea>
-            </div>
-
-            <button class="btn btn-primary btn-block" type="submit">Preview Booking Request</button>
-            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-          </form>
+            <p class="service-area">Replies during working hours (8:00 AM – 8:00 PM daily).</p>
+          </div>
         </div>
       </div>
     </section>
