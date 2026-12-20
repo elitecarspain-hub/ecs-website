@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elite Car Wash - Premium Car Care &amp; Detailing</title>
-  <meta name="description" content="Elite Car Wash delivers careful exterior washing, interior cleaning, waxing, and paint polishing for a spotless, showroom finish.">
+  <title>Elite Car Spa – Premium Car Care &amp; Detailing</title>
+  <meta name="description" content="Elite Car Spa delivers careful exterior washing, interior cleaning, waxing, and paint polishing for a spotless, showroom finish.">
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+  <link rel="apple-touch-icon" href="images/logo.jpg">
+  <link rel="preload" as="image" href="images/hero-before.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=14">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
-  <script src="script.js?v=5" defer></script>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <script src="script.js?v=14" defer></script>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5TVF65PM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -18,22 +22,31 @@
   </script>
 </head>
 <body>
+  <div class="intro-splash" id="intro-splash" aria-hidden="true">
+    <div class="intro-lockup" id="intro-lockup">
+      <img class="intro-logo" id="intro-logo" src="images/logo.webp" alt="" width="128" height="128">
+      <span class="intro-name" id="intro-name">Elite Car Spa</span>
+    </div>
+  </div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="Elite Car Wash home">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>Elite Car Wash</span>
+      <a class="brand" href="#home" aria-label="Elite Car Spa home">
+        <img class="brand-logo" src="images/logo.webp" alt="" width="36" height="36">
+        <span>Elite Car Spa</span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm nav-cta-mobile" href="#contact">Book a Wash</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
 
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <a href="#home">Home</a>
@@ -53,7 +66,7 @@
       <div class="hero-reel" aria-hidden="true">
         <img
           class="hero-img hero-layer-before"
-          src="images/hero-before.jpg"
+          src="images/hero-before.webp"
           alt=""
           width="1600"
           height="900"
@@ -62,11 +75,11 @@
         <div class="hero-layer-after">
           <img
             class="hero-img"
-            src="images/hero-after.jpg"
+            src="images/hero-after.webp"
             alt="Mahindra Thar transforming from muddy and dusty to freshly washed and gleaming inside an indoor detailing bay"
             width="1600"
             height="900"
-            fetchpriority="high"
+            decoding="async"
           >
         </div>
         <div class="hero-sweep"></div>
@@ -76,7 +89,7 @@
         <p class="hero-eyebrow reveal">Premium care for every drive</p>
         <h1 class="hero-title reveal">Spotless finish, handled with real care.</h1>
         <p class="hero-copy reveal">
-          Thoughtful exterior washing, deep interior cleaning, protective waxing, and precision paint polishing — tailored to keep your vehicle looking its best.
+          Thoughtful exterior washing, deep interior cleaning, protective waxing, and precision paint polishing – tailored to keep your vehicle looking its best.
         </p>
         <div class="hero-actions reveal">
           <a class="btn btn-primary" href="#contact">Book Your Wash</a>
@@ -103,14 +116,15 @@
           <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="suv">SUV</button>
           <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="luxury">Luxury Car</button>
           <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="two-wheeler">2-Wheeler</button>
+          <button class="vehicle-tab" type="button" role="tab" aria-selected="false" data-vehicle="premium-bikes">Premium Bikes</button>
         </div>
 
         <!-- Car Services (Hatchback / Sedan / Compact SUV / SUV / Luxury) -->
-        <div class="services-grid services-grid-3" id="car-services">
+        <div class="services-grid" id="car-services">
           <article class="card service-card reveal">
             <div class="service-top">
-              <h3>Foam Washing</h3>
-              <p class="price" data-price-key="foam">Ask Quote<span class="price-note" data-vehicle-label>Hatchback</span></p>
+              <h3>Foam Washing Service</h3>
+              <p class="price" data-price-key="foam">₹450<span class="price-note" data-vehicle-label>Hatchback</span></p>
             </div>
             <p class="service-desc">Complete exterior foam wash paired with interior vacuuming and crisp trim finish.</p>
             <ul class="feature-list">
@@ -121,14 +135,17 @@
               <li>Tyre Polishing</li>
               <li>Rim Polishing</li>
             </ul>
-            <p class="addon-note"><strong>Add-ons:</strong> Rat Repellent Spray · Diesel Spray</p>
-            <a class="btn btn-outline btn-block" data-wa-service="Foam Washing" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Foam+Washing+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Get Quote on WhatsApp</a>
+            <p class="addon-note">
+              <strong>Exterior only:</strong> <span data-price-key="foamExterior">₹300</span> ·
+              <strong>Add-on:</strong> Diesel Spray (<span data-price-key="diesel">₹90</span>) · Rat Repellent Spray
+            </p>
+            <a class="btn btn-outline btn-block" data-wa-service="Foam Washing Service" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Foam+Washing+Service+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
           </article>
 
           <article class="card service-card reveal">
             <div class="service-top">
-              <h3>Deep Cleaning &amp; Upholstery</h3>
-              <p class="price" data-price-key="deep">Ask Quote<span class="price-note" data-vehicle-label>Hatchback</span></p>
+              <h3>Interior Deep Cleaning Service</h3>
+              <p class="price" data-price-key="deep">₹1,000<span class="price-note" data-vehicle-label>Hatchback</span></p>
             </div>
             <p class="service-desc">Thorough cabin restoration targeting stains, trapped dust, seats, vents, and roof liner.</p>
             <ul class="feature-list">
@@ -139,43 +156,54 @@
               <li>Roof Liner Cleaning &amp; Stain Removal</li>
               <li>Dashboard &amp; Door Panel Cleaning</li>
             </ul>
-            <a class="btn btn-outline btn-block" data-wa-service="Deep Cleaning & Upholstery" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Deep+Cleaning+%26+Upholstery+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Get Quote on WhatsApp</a>
+            <a class="btn btn-outline btn-block" data-wa-service="Interior Deep Cleaning Service" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Interior+Deep+Cleaning+Service+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
           </article>
 
           <article class="card service-card is-popular reveal">
             <span class="badge">Full Shine</span>
             <div class="service-top">
-              <h3>Polishing &amp; Waxing</h3>
-              <p class="price" data-price-key="polish">₹3,500<span class="price-note" data-vehicle-label>Hatchback</span></p>
+              <h3>Polish Service</h3>
+              <p class="price" data-price-key="polish">₹2,000<span class="price-note" data-vehicle-label>Hatchback</span></p>
             </div>
-            <p class="service-desc">Foam wash, interior refresh, liquid polish, minor scratch reduction, and protective wax finish.</p>
+            <p class="service-desc">Exterior liquid polish to restore gloss and reduce minor surface swirl marks and scratches.</p>
             <ul class="feature-list">
-              <li>Foam Washing &amp; Floor Mat Washing</li>
               <li>Exterior Body Liquid Polishing</li>
               <li>Minor Scratch Removal</li>
-              <li>Exterior Body Wax Polishing</li>
-              <li>Interior Vacuuming &amp; Dashboard Polish</li>
-              <li>Tyre &amp; Rim Polishing</li>
+              <li>Surface Prep &amp; Finish Check</li>
+              <li>Gloss Enhancement</li>
             </ul>
-            <a class="btn btn-primary btn-block" data-wa-service="Polishing & Waxing" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Polishing+%26+Waxing+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
+            <a class="btn btn-primary btn-block" data-wa-service="Polish Service" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Polish+Service+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
+          </article>
+
+          <article class="card service-card reveal">
+            <div class="service-top">
+              <h3>Wax Service</h3>
+              <p class="price" data-price-key="wax">₹1,000<span class="price-note" data-vehicle-label>Hatchback</span></p>
+            </div>
+            <p class="service-desc">Protective exterior wax coating that boosts shine and helps repel water, dust, and road grime.</p>
+            <ul class="feature-list">
+              <li>Exterior Body Wax Application</li>
+              <li>High-Gloss Buff &amp; Finish</li>
+              <li>Protective Surface Layer</li>
+              <li>Tyre &amp; Trim Touch-up</li>
+            </ul>
+            <a class="btn btn-outline btn-block" data-wa-service="Wax Service" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Wax+Service+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
           </article>
         </div>
 
-        <!-- 2-Wheeler Services (shown when 2-Wheeler tab is selected) -->
+        <!-- 2-Wheeler / Premium Bikes Services -->
         <div class="bike-panel" id="bike-services" hidden>
-          <article class="card service-card is-popular reveal is-visible">
-            <span class="badge">2-Wheeler</span>
+          <article class="card service-card reveal is-visible">
             <div class="service-top">
-              <h3>Bike Foam Wash</h3>
-              <p class="price">Ask Quote<span class="price-note">2-Wheeler</span></p>
+              <h3>Foam Washing Service</h3>
+              <p class="price" data-bike-price>₹200<span class="price-note" data-bike-label>2-Wheeler</span></p>
             </div>
             <p class="service-desc">Careful foam wash for bikes and scooters with optional chain and underbody care add-ons.</p>
-            <ul class="feature-list">
+            <ul class="feature-list" id="bike-features">
               <li>Foam Wash</li>
-              <li>Add-on: Diesel Spray</li>
-              <li>Add-on: Chain Lube Spray</li>
+              <li>Add-on: Diesel Spray – ₹60</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+a+2-Wheeler+Foam+Wash" target="_blank" rel="noopener noreferrer">Get Quote on WhatsApp</a>
+            <a class="btn btn-primary btn-block" id="bike-wa-link" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Foam+Washing+Service+for+my+2-Wheeler" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
           </article>
         </div>
 
@@ -183,8 +211,8 @@
         <div class="subs-block reveal" id="subscriptions">
           <div class="subs-head">
             <div>
-              <h3>Monthly Subscription Car Wash Plans</h3>
-              <p class="section-sub">Keep your vehicle looking its best, every day — at a better value. Selected vehicle: <strong id="subs-vehicle-label">Hatchback</strong></p>
+              <h3>Monthly Subscription Car Wash Plans for <span class="subs-vehicle-accent" id="subs-vehicle-label">Hatchback</span></h3>
+              <p class="section-sub">Keep your vehicle looking its best, every day – at a better value.</p>
             </div>
           </div>
 
@@ -197,7 +225,7 @@
                 </div>
                 <p class="price" data-sub-price="basic">₹1,800</p>
               </div>
-              <p class="service-desc">Lowest commitment — best for occasional regular customers.</p>
+              <p class="service-desc">Lowest commitment – best for occasional regular customers.</p>
               <a class="btn btn-outline btn-block" data-wa-plan="Basic (4 Washes)" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27m+interested+in+the+Basic+(4+Washes)+subscription+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Choose Basic</a>
             </article>
 
@@ -210,7 +238,7 @@
                 </div>
                 <p class="price" data-sub-price="standard">₹3,400</p>
               </div>
-              <p class="service-desc">Better value than Basic — suitable for daily commuters and family vehicles.</p>
+              <p class="service-desc">Better value than Basic – suitable for daily commuters and family vehicles.</p>
               <a class="btn btn-primary btn-block" data-wa-plan="Standard (8 Washes)" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27m+interested+in+the+Standard+(8+Washes)+subscription+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Choose Standard</a>
             </article>
 
@@ -222,7 +250,7 @@
                 </div>
                 <p class="price" data-sub-price="premium">₹4,800</p>
               </div>
-              <p class="service-desc">Highest discount — suitable for frequently driven vehicles.</p>
+              <p class="service-desc">Highest discount – suitable for frequently driven vehicles.</p>
               <a class="btn btn-outline btn-block" data-wa-plan="Premium (12 Washes)" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27m+interested+in+the+Premium+(12+Washes)+subscription+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Choose Premium</a>
             </article>
           </div>
@@ -265,7 +293,7 @@
                 </tr>
                 <tr data-row-vehicle="luxury">
                   <th scope="row">Luxury Car</th>
-                  <td colspan="3">Custom quote — enquire on WhatsApp</td>
+                  <td colspan="3">Custom quote – enquire on WhatsApp</td>
                 </tr>
               </tbody>
             </table>
@@ -298,34 +326,21 @@
             <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-polishing" id="tab-polishing" data-compare-index="1">Polishing</button>
             <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-interior" id="tab-interior" data-compare-index="2">Interior Clean</button>
           </div>
-          <div class="compare-arrows">
-            <button class="compare-arrow" type="button" data-compare-step="-1" aria-label="Previous comparison">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="15 18 9 12 15 6"></polyline>
-              </svg>
-            </button>
-            <span class="compare-counter" id="compare-counter" aria-live="polite">1 / 3</span>
-            <button class="compare-arrow" type="button" data-compare-step="1" aria-label="Next comparison">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="9 18 15 12 9 6"></polyline>
-              </svg>
-            </button>
-          </div>
         </div>
 
         <div class="compare-grid" id="compare-carousel">
-          <figure class="compare-block is-active reveal" id="compare-washing" role="tabpanel" aria-labelledby="tab-washing">
-            <figcaption class="compare-header">
+          <div class="compare-block is-active reveal" id="compare-washing" role="tabpanel" aria-labelledby="tab-washing">
+            <div class="compare-header">
               <div>
                 <h3>Washing</h3>
                 <p>Lifting stubborn road film, dust, and wheel buildup for a crisp, spotless finish.</p>
               </div>
               <span class="compare-pill">Drag to compare</span>
-            </figcaption>
+            </div>
             <div class="compare" style="--pos: 50%;">
               <img
                 class="compare-img"
-                src="images/hero-after.jpg"
+                src="images/hero-after.webp"
                 alt="After washing: spotless, gleaming dark grey Mahindra Thar inside a bright indoor detailing bay"
                 width="1600"
                 height="900"
@@ -334,7 +349,7 @@
               <div class="compare-before">
                 <img
                   class="compare-img"
-                  src="images/hero-before.jpg"
+                  src="images/hero-before.webp"
                   alt="Before washing: the same dark grey Mahindra Thar covered in mud splashes, dust, and wheel grime"
                   width="1600"
                   height="900"
@@ -362,20 +377,20 @@
                 aria-label="Compare before and after washing"
               >
             </div>
-          </figure>
+          </div>
 
-          <figure class="compare-block reveal" id="compare-polishing" role="tabpanel" aria-labelledby="tab-polishing" hidden>
-            <figcaption class="compare-header">
+          <div class="compare-block reveal" id="compare-polishing" role="tabpanel" aria-labelledby="tab-polishing" hidden>
+            <div class="compare-header">
               <div>
                 <h3>Polishing</h3>
                 <p>Refining dull, swirl-marked clear coat into crisp, mirror-like reflections.</p>
               </div>
               <span class="compare-pill">Drag to compare</span>
-            </figcaption>
+            </div>
             <div class="compare" style="--pos: 50%;">
               <img
                 class="compare-img"
-                src="images/polish-after.jpg"
+                src="images/polish-after.webp"
                 alt="After polishing: deep navy car paint with crisp mirror-like reflections and no swirl marks"
                 width="1280"
                 height="720"
@@ -384,7 +399,7 @@
               <div class="compare-before">
                 <img
                   class="compare-img"
-                  src="images/polish-before.jpg"
+                  src="images/polish-before.webp"
                   alt="Before polishing: the same deep navy car paint showing dull haze, light scratches, and swirl marks"
                   width="1280"
                   height="720"
@@ -412,20 +427,20 @@
                 aria-label="Compare before and after polishing"
               >
             </div>
-          </figure>
+          </div>
 
-          <figure class="compare-block reveal" id="compare-interior" role="tabpanel" aria-labelledby="tab-interior" hidden>
-            <figcaption class="compare-header">
+          <div class="compare-block reveal" id="compare-interior" role="tabpanel" aria-labelledby="tab-interior" hidden>
+            <div class="compare-header">
               <div>
                 <h3>Interior Clean</h3>
                 <p>Deep vacuuming and careful surface detailing to remove dust, smudges, and buildup.</p>
               </div>
               <span class="compare-pill">Drag to compare</span>
-            </figcaption>
+            </div>
             <div class="compare" style="--pos: 50%;">
               <img
                 class="compare-img"
-                src="images/interior-after.jpg"
+                src="images/interior-after.webp"
                 alt="After interior clean: spotless dark sedan cabin with clean dashboard, console, seats, and carpets"
                 width="1280"
                 height="720"
@@ -434,7 +449,7 @@
               <div class="compare-before">
                 <img
                   class="compare-img"
-                  src="images/interior-before.jpg"
+                  src="images/interior-before.webp"
                   alt="Before interior clean: the same sedan cabin showing dust on the dashboard, crumbs, stains, and messy floor mats"
                   width="1280"
                   height="720"
@@ -462,7 +477,7 @@
                 aria-label="Compare before and after interior clean"
               >
             </div>
-          </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -542,24 +557,24 @@
       <div class="container about-grid">
         <div class="about-media reveal">
           <img
-            src="images/about.jpg?v=2"
-            alt="Elite Car Wash Indian detailer carefully buffing a dark grey SUV door with a clean aqua microfiber towel"
+            src="images/about.webp"
+            alt="Elite Car Spa Indian detailer carefully buffing a dark grey SUV door with a clean aqua microfiber towel"
             width="1200"
             height="900"
             loading="lazy"
           >
         </div>
         <div class="about-copy reveal">
-          <p class="eyebrow">About Elite Car Wash</p>
+          <p class="eyebrow">About Elite Car Spa</p>
           <h2>A calmer, more careful standard of car care</h2>
           <p>
-            Elite Car Wash was built around a simple idea: your car shouldn’t have to go through harsh brushes or rushed queues to look freshly detailed. We take the time to clean thoroughly, protect delicate finishes, and hand the keys back with a result you genuinely notice.
+            Elite Car Spa was built around a simple idea: your car shouldn’t have to go through harsh brushes or rushed queues to look freshly detailed. We take the time to clean thoroughly, protect delicate finishes, and hand the keys back with a result you genuinely notice.
           </p>
           <p>
             Whether it’s a quick weekly exterior wash, a deep family-car interior reset, or a careful single-stage polish, our process stays methodical, tidy, and transparent from drop-off to pickup.
           </p>
           <p class="edit-note">
-            Serving <strong>V. Kallahalli, Volagerekallahalli, Bengaluru</strong> and nearby neighborhoods — open every day from 8:00 AM to 8:00 PM.
+            Serving <strong>Volagerekallahalli, Chambenahalli, Ittangur, Yamare, Dommasandra, Sarjapur Road, Sarjapura, Bengaluru</strong> and nearby neighborhoods - open every day from 8:00 A.M. to 8:00 P.M.
           </p>
           <a class="btn btn-primary" href="#contact">Schedule Your Visit</a>
         </div>
@@ -572,28 +587,28 @@
         <div class="section-head reveal">
           <p class="eyebrow">Customer Feedback</p>
           <h2 id="reviews-heading">What customers say</h2>
-          <p class="section-sub">Rated <strong>4.9 / 5</strong> on Google across 19 reviews — here is feedback from recent 5-star visits.</p>
+          <p class="section-sub" id="reviews-summary">Rated <strong>4.9 / 5</strong> on Google – here's a glimpse from the recent 5-star visits.</p>
         </div>
-        <div class="reviews-grid">
+        <div class="reviews-grid" id="reviews-grid">
           <blockquote class="card review-card reveal">
             <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
             <p>“Excellent service for my EV car and bike. They both came out as good as new. People are well mannered and take instructions very seriously to make sure customers go out with a smile on their faces. Highly recommended this place. Thank you.”</p>
-            <footer>— <strong>Vinay Kallakurchi</strong>, Google Review</footer>
+            <footer>– <strong>Vinay Kallakurchi</strong>, Google Review</footer>
           </blockquote>
           <blockquote class="card review-card reveal">
             <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
             <p>“Had a great experience at Elite Car Spa! The staff is polite, the foam wash left my car spotless and shiny, and the service was quick without any issues. Definitely recommended if you want a reliable and neat wash for your car.”</p>
-            <footer>— <strong>Deepak Nagpal</strong>, Google Review</footer>
+            <footer>– <strong>Deepak Nagpal</strong>, Google Review</footer>
           </blockquote>
           <blockquote class="card review-card reveal">
             <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
-            <p>“Took my XUV700 here for a complete wash, and I’m thoroughly impressed! The XUV has a lot of surface area and tight spots around the body panels, but the crew paid attention to every detail—from the foam wash to interior cleaning and tire dressing. No water spots left behind and the cabin feels fresh and dust-free. Prompt and professional service. Will definitely be bringing my car back regularly!”</p>
-            <footer>— <strong>Arun Kumar</strong>, Google Review</footer>
+            <p>“Took my XUV700 here for a complete wash, and I’m thoroughly impressed! The XUV has a lot of surface area and tight spots around the body panels, but the crew paid attention to every detail–from the foam wash to interior cleaning and tire dressing. No water spots left behind and the cabin feels fresh and dust-free. Prompt and professional service. Will definitely be bringing my car back regularly!”</p>
+            <footer>– <strong>Arun Kumar</strong>, Google Review</footer>
           </blockquote>
           <blockquote class="card review-card reveal">
             <p class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
             <p>“Amazing Service. Neat work. Nothing to complain. Had a great experience.”</p>
-            <footer>— <strong>CA Tejas Raichurkar</strong>, Google Review</footer>
+            <footer>– <strong>CA Tejas Raichurkar</strong>, Google Review</footer>
           </blockquote>
         </div>
       </div>
@@ -606,7 +621,7 @@
           <p class="eyebrow">Location &amp; Contact</p>
           <h2>Book a wash or ask a question</h2>
           <p class="section-sub">
-            Visit us at V. Kallahalli Main Rd, Bengaluru — listed on Google Maps as <strong>Elite Car Spa</strong>.
+            Visit us at V. Kallahalli Main Rd, Bengaluru – listed on Google Maps as <strong>Elite Car Spa</strong>.
           </p>
         </div>
 
@@ -616,27 +631,23 @@
               <dl class="info-list">
                 <div>
                   <dt>Address</dt>
-                  <dd>V. Kallahalli Main Rd, near Sthiira Sports, near PSR ASTER Apartment, V. Kallahalli, Volagerekallahalli, Bengaluru, Karnataka 562125</dd>
+                  <dd>Near Sthiira Sports, Volagerekallahalli Main Road, Bengaluru, Karnataka - 562125</dd>
                 </div>
                 <div>
-                  <dt>Phone</dt>
-                  <dd><a href="tel:+919980434545">099804 34545</a></dd>
+                  <dt>Call</dt>
+                  <dd><a href="tel:+919980434545">+91 99804 34545</a></dd>
                 </div>
                 <div>
-                  <dt>Email</dt>
-                  <dd><a href="mailto:hello@elitecarwash.example">[hello@elitecarwash.example]</a></dd>
-                </div>
-                <div>
-                  <dt>Opening Hours</dt>
+                  <dt>Business Hours</dt>
                   <dd>
-                    Mon – Sun: 8:00 AM – 8:00 PM
+                    Monday to Sunday | 8:00 A.M. - 8:00 P.M.
                   </dd>
                 </div>
               </dl>
 
               <div class="map-embed-wrap">
                 <iframe
-                  title="Map showing Elite Car Spa at V. Kallahalli Main Rd, Bengaluru"
+                  title="Map showing Elite Car Spa at V. Kallahalli Main Road, Bengaluru"
                   src="https://www.google.com/maps?q=12.8806763,77.7717506&amp;z=16&amp;output=embed"
                   width="600"
                   height="260"
@@ -649,7 +660,6 @@
                 <a class="btn btn-outline btn-sm" href="https://maps.app.goo.gl/eE71NUG9s73z48Jb8" target="_blank" rel="noopener noreferrer">
                   Get Directions
                 </a>
-                <span class="service-area">Walk-ins welcome across V. Kallahalli, Volagerekallahalli &amp; nearby Bengaluru areas.</span>
               </div>
             </div>
           </div>
@@ -657,12 +667,12 @@
           <div class="card whatsapp-card reveal">
             <h3>Book directly on WhatsApp</h3>
             <p class="form-intro">
-              Skip the form — message us directly on WhatsApp for quick slot confirmation, pricing for your car model, or any questions.
+              Message us directly on WhatsApp for quick slot confirmation, pricing for your car model, or any questions.
             </p>
             <ul class="feature-list">
-              <li>Share your vehicle model &amp; preferred package</li>
-              <li>Pick a convenient time (Mon – Sun, 8:00 AM – 8:00 PM)</li>
-              <li>Get instant confirmation from our team</li>
+              <li>Share your vehicle model &amp; preferred package.</li>
+              <li>Pick a convenient time (Monday to Sunday | 8:00 A.M. - 8:00 P.M.).</li>
+              <li>Get instant confirmation from our team.</li>
             </ul>
             <div class="whatsapp-actions">
               <a
@@ -676,9 +686,9 @@
                 </svg>
                 Chat on WhatsApp
               </a>
-              <a class="btn btn-outline btn-block" href="tel:+919980434545">Call 099804 34545</a>
+              <a class="btn btn-outline btn-block" href="tel:+919980434545">Call +91 99804 34545</a>
             </div>
-            <p class="service-area">Replies during working hours (8:00 AM – 8:00 PM daily).</p>
+            <p class="service-area">Replies during working hours.</p>
           </div>
         </div>
       </div>
@@ -703,14 +713,14 @@
     <div class="container footer-grid">
       <div>
         <a class="brand brand-light" href="#top">
-          <span class="brand-mark" aria-hidden="true"></span>
-          <span>Elite Car Wash</span>
+          <img class="brand-logo" src="images/logo.webp" alt="" width="36" height="36">
+          <span>Elite Car Spa</span>
         </a>
         <p class="footer-copy">Careful exterior washing, interior cleaning, waxing, and polishing with clear pricing and genuine attention to detail.</p>
       </div>
 
       <div>
-        <h4>Quick Links</h4>
+        <h3>Quick Links</h3>
         <ul class="footer-links">
           <li><a href="#home">Home</a></li>
           <li><a href="#services">Services</a></li>
@@ -720,27 +730,35 @@
       </div>
 
       <div>
-        <h4>Contact &amp; Hours</h4>
+        <h3>Contact &amp; Hours</h3>
         <ul class="footer-links">
-          <li>V. Kallahalli Main Rd, Bengaluru 562125</li>
-          <li><a href="tel:+919980434545">099804 34545</a></li>
-          <li><a href="mailto:hello@elitecarwash.example">[hello@elitecarwash.example]</a></li>
-          <li>Mon – Sun: 8:00 AM – 8:00 PM</li>
+          <li>Near Sthiira Sports, Volagerekallahalli Main Road, Bengaluru, Karnataka - 562125</li>
+          <li><a href="tel:+919980434545">+91 99804 34545</a></li>
+          <li>Monday to Sunday | 8:00 A.M. – 8:00 P.M.</li>
         </ul>
       </div>
 
       <div>
-        <h4>Follow</h4>
-        <ul class="footer-links">
-          <li><a href="#contact">Instagram (placeholder)</a></li>
-          <li><a href="#contact">Facebook (placeholder)</a></li>
-          <li><a href="https://maps.app.goo.gl/eE71NUG9s73z48Jb8" target="_blank" rel="noopener noreferrer">Google Reviews (4.9 ★)</a></li>
-        </ul>
+        <h3>Follow</h3>
+        <div class="social-links">
+          <a class="social-icon" href="https://www.instagram.com/elitecarspa.in" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"></circle>
+            </svg>
+          </a>
+          <a class="social-icon" href="https://maps.app.goo.gl/eE71NUG9s73z48Jb8" target="_blank" rel="noopener noreferrer" aria-label="Google Reviews (4.9 stars)" title="Google Reviews (4.9 ★)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21.35 11.1H12v3.2h5.35c-.23 1.48-1.69 4.35-5.35 4.35a5.65 5.65 0 1 1 0-11.3c1.61 0 2.69.69 3.3 1.28l2.25-2.17C16.1 5.1 14.23 4.3 12 4.3a7.7 7.7 0 1 0 0 15.4c4.44 0 7.39-3.12 7.39-7.52 0-.5-.05-.89-.04-1.08z"></path>
+            </svg>
+          </a>
+        </div>
       </div>
     </div>
 
     <div class="container footer-bottom">
-      <p>&copy; <span id="year">2026</span> Elite Car Wash. All rights reserved.</p>
+      <p>&copy; <span id="year">2026</span> Elite Car Spa. All rights reserved.</p>
     </div>
   </footer>
 </body>

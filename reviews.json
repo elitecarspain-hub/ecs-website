@@ -1,0 +1,27 @@
+{
+  "averageRating": 4.9,
+  "totalReviewCount": 19,
+  "updatedAt": "2026-12-20T00:00:00.000Z",
+  "reviews": [
+    {
+      "author": "Vinay Kallakurchi",
+      "rating": 5,
+      "comment": "Excellent service for my EV car and bike. They both came out as good as new. People are well mannered and take instructions very seriously to make sure customers go out with a smile on their faces. Highly recommended this place. Thank you."
+    },
+    {
+      "author": "Deepak Nagpal",
+      "rating": 5,
+      "comment": "Had a great experience at Elite Car Spa! The staff is polite, the foam wash left my car spotless and shiny, and the service was quick without any issues. Definitely recommended if you want a reliable and neat wash for your car."
+    },
+    {
+      "author": "Arun Kumar",
+      "rating": 5,
+      "comment": "Took my XUV700 here for a complete wash, and I’m thoroughly impressed! The XUV has a lot of surface area and tight spots around the body panels, but the crew paid attention to every detail–from the foam wash to interior cleaning and tire dressing. No water spots left behind and the cabin feels fresh and dust-free. Prompt and professional service. Will definitely be bringing my car back regularly!"
+    },
+    {
+      "author": "CA Tejas Raichurkar",
+      "rating": 5,
+      "comment": "Amazing Service. Neat work. Nothing to complain. Had a great experience."
+    }
+  ]
+}
