@@ -100,81 +100,31 @@ if (navToggle && siteNav) {
   });
 }
 
-// Vehicle-tier pricing switcher
+// Vehicle-tier switcher (prices hidden)
 const VEHICLE_DATA = {
-  hatchback: {
-    label: 'Hatchback',
-    foam: '₹450',
-    foamExterior: '₹300',
-    deep: '₹1,000',
-    polish: '₹2,000',
-    wax: '₹1,000',
-    diesel: '₹90',
-    subs: { basic: '₹1,800', standard: '₹3,400', premium: '₹4,800' },
-  },
-  sedan: {
-    label: 'Sedan',
-    foam: '₹500',
-    foamExterior: '₹350',
-    deep: '₹1,500',
-    polish: '₹2,500',
-    wax: '₹1,500',
-    diesel: '₹90',
-    subs: { basic: '₹2,200', standard: '₹4,100', premium: '₹5,800' },
-  },
-  'compact-suv': {
-    label: 'Compact SUV',
-    foam: '₹550',
-    foamExterior: '₹400',
-    deep: '₹2,000',
-    polish: '₹3,000',
-    wax: '₹2,000',
-    diesel: '₹90',
-    subs: { basic: '₹2,500', standard: '₹4,800', premium: '₹6,700' },
-  },
-  suv: {
-    label: 'SUV',
-    foam: '₹600',
-    foamExterior: '₹450',
-    deep: '₹2,500',
-    polish: '₹3,500',
-    wax: '₹2,500',
-    diesel: '₹90',
-    subs: { basic: '₹2,900', standard: '₹5,400', premium: '₹7,700' },
-  },
-  luxury: {
-    label: 'Luxury Car',
-    foam: 'Ask Quote',
-    foamExterior: 'Ask Quote',
-    deep: 'Ask Quote',
-    polish: 'Ask Quote',
-    wax: 'Ask Quote',
-    diesel: 'Ask Quote',
-    subs: { basic: 'Ask Quote', standard: 'Ask Quote', premium: 'Ask Quote' },
-  },
+  hatchback: { label: 'Hatchback' },
+  sedan: { label: 'Sedan' },
+  'compact-suv': { label: 'Compact SUV' },
+  suv: { label: 'SUV' },
+  luxury: { label: 'Luxury Car' },
 };
 
 const BIKE_DATA = {
   'two-wheeler': {
     label: '2-Wheeler',
-    foam: '₹200',
-    features: ['Foam Wash', 'Add-on: Diesel Spray – ₹60'],
+    features: ['Foam Wash', 'Add-on: Diesel Spray'],
   },
   'premium-bikes': {
     label: 'Premium Bikes',
-    foam: '₹300',
-    features: ['Foam Wash', 'Add-on: Chain Lube Spray – ₹90'],
+    features: ['Foam Wash', 'Add-on: Chain Lube Spray'],
   },
 };
 
 const vehicleTabs = [...document.querySelectorAll('.vehicle-tab')];
 const carServices = document.querySelector('#car-services');
 const bikeServices = document.querySelector('#bike-services');
-const bikePrice = document.querySelector('[data-bike-price]');
 const bikeFeatures = document.querySelector('#bike-features');
 const bikeWaLink = document.querySelector('#bike-wa-link');
-const subsBlock = document.querySelector('#subscriptions');
-const subsVehicleLabel = document.querySelector('#subs-vehicle-label');
 const waBase = 'https://api.whatsapp.com/send/?phone=919980434545&text=';
 
 const selectVehicle = (key) => {
@@ -188,16 +138,9 @@ const selectVehicle = (key) => {
   const isBike = Boolean(bikeInfo);
   if (carServices) carServices.hidden = isBike;
   if (bikeServices) bikeServices.hidden = !isBike;
-  if (subsBlock) subsBlock.hidden = isBike;
 
   if (isBike) {
-    if (bikePrice) {
-      const note = document.createElement('span');
-      note.className = 'price-note';
-      note.dataset.bikeLabel = '';
-      note.textContent = bikeInfo.label;
-      bikePrice.replaceChildren(bikeInfo.foam, note);
-    }
+    document.querySelectorAll('[data-bike-label]').forEach((el) => { el.textContent = bikeInfo.label; });
     if (bikeFeatures) {
       const items = bikeInfo.features.map((text) => {
         const li = document.createElement('li');
@@ -217,40 +160,10 @@ const selectVehicle = (key) => {
   if (!info) return;
 
   document.querySelectorAll('[data-vehicle-label]').forEach((el) => { el.textContent = info.label; });
-  if (subsVehicleLabel) subsVehicleLabel.textContent = info.label;
-
-  ['foam', 'deep', 'polish', 'wax'].forEach((priceKey) => {
-    const el = document.querySelector(`[data-price-key="${priceKey}"]`);
-    if (!el) return;
-    const note = document.createElement('span');
-    note.className = 'price-note';
-    note.dataset.vehicleLabel = '';
-    note.textContent = info.label;
-    el.replaceChildren(info[priceKey], note);
-  });
-
-  ['foamExterior', 'diesel'].forEach((priceKey) => {
-    const el = document.querySelector(`[data-price-key="${priceKey}"]`);
-    if (el) el.textContent = info[priceKey];
-  });
-
-  Object.entries(info.subs).forEach(([plan, price]) => {
-    const el = document.querySelector(`[data-sub-price="${plan}"]`);
-    if (el) el.textContent = price;
-  });
 
   document.querySelectorAll('[data-wa-service]').forEach((link) => {
     const msg = `Hi Elite Car Spa, I'd like to book ${link.dataset.waService} for my ${info.label}`;
     link.href = `${waBase}${encodeURIComponent(msg)}`;
-  });
-
-  document.querySelectorAll('[data-wa-plan]').forEach((link) => {
-    const msg = `Hi Elite Car Spa, I'm interested in the ${link.dataset.waPlan} subscription for my ${info.label}`;
-    link.href = `${waBase}${encodeURIComponent(msg)}`;
-  });
-
-  document.querySelectorAll('[data-row-vehicle]').forEach((row) => {
-    row.classList.toggle('is-selected', row.dataset.rowVehicle === key);
   });
 };
 
@@ -320,6 +233,59 @@ if (prefersReduced || !('IntersectionObserver' in window)) {
 const yearEl = document.querySelector('#year');
 if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+// Gallery carousel (full-width paginated slides, auto-rotates every 5 seconds)
+const galleryCarousel = document.querySelector('#gallery-carousel');
+const gallerySlides = [...document.querySelectorAll('#gallery-carousel .gallery-slide')];
+const galleryDots = [...document.querySelectorAll('#gallery-carousel .gallery-dot')];
+
+if (galleryCarousel && gallerySlides.length && galleryDots.length) {
+  let activeGallery = 0;
+  let galleryTimer = null;
+
+  const showGallery = (index) => {
+    activeGallery = (index + gallerySlides.length) % gallerySlides.length;
+    gallerySlides.forEach((slide, i) => {
+      slide.classList.toggle('is-active', i === activeGallery);
+    });
+    galleryDots.forEach((dot, i) => {
+      const active = i === activeGallery;
+      dot.classList.toggle('is-active', active);
+      if (active) {
+        dot.setAttribute('aria-current', 'true');
+      } else {
+        dot.removeAttribute('aria-current');
+      }
+    });
+  };
+
+  const stopGalleryAuto = () => {
+    if (galleryTimer) {
+      clearInterval(galleryTimer);
+      galleryTimer = null;
+    }
+  };
+
+  const startGalleryAuto = () => {
+    if (prefersReduced) return;
+    stopGalleryAuto();
+    galleryTimer = setInterval(() => showGallery(activeGallery + 1), 5000);
+  };
+
+  galleryDots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      showGallery(i);
+      startGalleryAuto();
+    });
+  });
+
+  galleryCarousel.addEventListener('mouseenter', stopGalleryAuto);
+  galleryCarousel.addEventListener('mouseleave', startGalleryAuto);
+  galleryCarousel.addEventListener('focusin', stopGalleryAuto);
+  galleryCarousel.addEventListener('focusout', startGalleryAuto);
+
+  startGalleryAuto();
+}
+
 // Load synced Google Business Profile reviews (updated monthly via GitHub Actions)
 const reviewsGrid = document.querySelector('#reviews-grid');
 const reviewsSummary = document.querySelector('#reviews-summary');
@@ -360,14 +326,11 @@ if (reviewsGrid) {
         reviewsGrid.replaceChildren(fragment);
       }
 
-      if (reviewsSummary && typeof data.averageRating === 'number' && typeof data.totalReviewCount === 'number') {
+      if (reviewsSummary && typeof data.averageRating === 'number') {
         const strong = document.createElement('strong');
-        strong.textContent = `${data.averageRating.toFixed(1)} / 5`;
-        reviewsSummary.replaceChildren(
-          'Rated ',
-          strong,
-          ` on Google across ${data.totalReviewCount} reviews – here is feedback from recent visits.`
-        );
+        strong.className = 'rating-score';
+        strong.textContent = data.averageRating.toFixed(1);
+        reviewsSummary.replaceChildren('Rated ', strong, ' / 5');
       }
     })
     .catch(() => {

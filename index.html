@@ -51,7 +51,8 @@
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <a href="#home">Home</a>
         <a href="#services">Services</a>
-        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
         <a href="#contact">Contact</a>
         <a class="btn btn-primary btn-sm nav-cta" href="#contact">Book a Wash</a>
       </nav>
@@ -105,7 +106,7 @@
           <p class="eyebrow">Services</p>
           <h2>Care packages by vehicle type</h2>
           <p class="section-sub">
-            Select your vehicle below to view exact Google Business rates and request instant booking on WhatsApp.
+            Select your vehicle below to view included services and request instant booking on WhatsApp.
           </p>
         </div>
 
@@ -124,7 +125,7 @@
           <article class="card service-card reveal">
             <div class="service-top">
               <h3>Foam Washing Service</h3>
-              <p class="price" data-price-key="foam">₹450<span class="price-note" data-vehicle-label>Hatchback</span></p>
+              <p class="price-note" data-vehicle-label>Hatchback</p>
             </div>
             <p class="service-desc">Complete exterior foam wash paired with interior vacuuming and crisp trim finish.</p>
             <ul class="feature-list">
@@ -136,8 +137,8 @@
               <li>Rim Polishing</li>
             </ul>
             <p class="addon-note">
-              <strong>Exterior only:</strong> <span data-price-key="foamExterior">₹300</span> ·
-              <strong>Add-on:</strong> Diesel Spray (<span data-price-key="diesel">₹90</span>) · Rat Repellent Spray
+              <strong>Also available:</strong> Exterior-only wash ·
+              <strong>Add-ons:</strong> Diesel Spray · Rat Repellent Spray
             </p>
             <a class="btn btn-outline btn-block" data-wa-service="Foam Washing Service" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Foam+Washing+Service+for+my+Hatchback" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
           </article>
@@ -145,7 +146,7 @@
           <article class="card service-card reveal">
             <div class="service-top">
               <h3>Interior Deep Cleaning Service</h3>
-              <p class="price" data-price-key="deep">₹1,000<span class="price-note" data-vehicle-label>Hatchback</span></p>
+              <p class="price-note" data-vehicle-label>Hatchback</p>
             </div>
             <p class="service-desc">Thorough cabin restoration targeting stains, trapped dust, seats, vents, and roof liner.</p>
             <ul class="feature-list">
@@ -163,7 +164,7 @@
             <span class="badge">Full Shine</span>
             <div class="service-top">
               <h3>Polish Service</h3>
-              <p class="price" data-price-key="polish">₹2,000<span class="price-note" data-vehicle-label>Hatchback</span></p>
+              <p class="price-note" data-vehicle-label>Hatchback</p>
             </div>
             <p class="service-desc">Exterior liquid polish to restore gloss and reduce minor surface swirl marks and scratches.</p>
             <ul class="feature-list">
@@ -178,7 +179,7 @@
           <article class="card service-card reveal">
             <div class="service-top">
               <h3>Wax Service</h3>
-              <p class="price" data-price-key="wax">₹1,000<span class="price-note" data-vehicle-label>Hatchback</span></p>
+              <p class="price-note" data-vehicle-label>Hatchback</p>
             </div>
             <p class="service-desc">Protective exterior wax coating that boosts shine and helps repel water, dust, and road grime.</p>
             <ul class="feature-list">
@@ -196,19 +197,19 @@
           <article class="card service-card reveal is-visible">
             <div class="service-top">
               <h3>Foam Washing Service</h3>
-              <p class="price" data-bike-price>₹200<span class="price-note" data-bike-label>2-Wheeler</span></p>
+              <p class="price-note" data-bike-label>2-Wheeler</p>
             </div>
             <p class="service-desc">Careful foam wash for bikes and scooters with optional chain and underbody care add-ons.</p>
             <ul class="feature-list" id="bike-features">
               <li>Foam Wash</li>
-              <li>Add-on: Diesel Spray – ₹60</li>
+              <li>Add-on: Diesel Spray</li>
             </ul>
             <a class="btn btn-primary btn-block" id="bike-wa-link" href="https://api.whatsapp.com/send/?phone=919980434545&amp;text=Hi+Elite+Car+Spa%2C+I%27d+like+to+book+Foam+Washing+Service+for+my+2-Wheeler" target="_blank" rel="noopener noreferrer">Book on WhatsApp</a>
           </article>
         </div>
 
-        <!-- Monthly Subscription Car Wash Plans -->
-        <div class="subs-block reveal" id="subscriptions">
+        <!-- Monthly Subscription Car Wash Plans (hidden) -->
+        <div class="subs-block reveal" id="subscriptions" hidden>
           <div class="subs-head">
             <div>
               <h3>Monthly Subscription Car Wash Plans for <span class="subs-vehicle-accent" id="subs-vehicle-label">Hatchback</span></h3>
@@ -318,14 +319,6 @@
           <p class="section-sub">
             Drag either slider or use your keyboard arrow keys to compare before and after results. Sample placeholder imagery shown below.
           </p>
-        </div>
-
-        <div class="compare-pager reveal" role="group" aria-label="Before and after showcase navigation">
-          <div class="compare-tabs" role="tablist" aria-label="Choose comparison category">
-            <button class="compare-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="compare-washing" id="tab-washing" data-compare-index="0">Washing</button>
-            <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-polishing" id="tab-polishing" data-compare-index="1">Polishing</button>
-            <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-interior" id="tab-interior" data-compare-index="2">Interior Clean</button>
-          </div>
         </div>
 
         <div class="compare-grid" id="compare-carousel">
@@ -479,6 +472,14 @@
             </div>
           </div>
         </div>
+
+        <div class="compare-pager reveal" role="group" aria-label="Before and after showcase navigation">
+          <div class="compare-tabs" role="tablist" aria-label="Choose comparison category">
+            <button class="compare-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="compare-washing" id="tab-washing" data-compare-index="0">Washing</button>
+            <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-polishing" id="tab-polishing" data-compare-index="1">Polishing</button>
+            <button class="compare-tab" type="button" role="tab" aria-selected="false" aria-controls="compare-interior" id="tab-interior" data-compare-index="2">Interior Clean</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -581,13 +582,68 @@
       </div>
     </section>
 
-    <!-- Testimonials (clearly labeled editable sample quotes) -->
-    <section class="section section-muted" aria-labelledby="reviews-heading">
+    <!-- Gallery -->
+    <section class="section section-muted" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2 id="gallery-heading">Recent work at Elite Car Spa</h2>
+          <p class="section-sub">A look at our foam washes, paint polishing, and interior detailing finishes.</p>
+        </div>
+        <div class="gallery-carousel reveal" id="gallery-carousel" role="region" aria-roledescription="carousel" aria-label="Elite Car Spa work gallery">
+          <div class="gallery-track">
+            <figure class="gallery-slide is-active">
+              <img src="images/hero-after.webp" alt="Freshly washed and gleaming black Mahindra Thar inside the detailing bay" width="1600" height="900" loading="lazy" decoding="async">
+              <figcaption>Exterior Foam Wash</figcaption>
+            </figure>
+            <figure class="gallery-slide">
+              <img src="images/wash-after.webp" alt="Clean sedan exterior finish after a thorough foam wash" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>Spotless Rinse &amp; Dry</figcaption>
+            </figure>
+            <figure class="gallery-slide">
+              <img src="images/polish-after.webp" alt="Deep glossy paint finish after liquid polishing and buffing" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>Paint Polish &amp; Gloss</figcaption>
+            </figure>
+            <figure class="gallery-slide">
+              <img src="images/interior-after.webp" alt="Clean right-hand drive car cabin after interior deep cleaning" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>Interior Deep Clean</figcaption>
+            </figure>
+            <figure class="gallery-slide">
+              <img src="images/about.webp" alt="Detailer carefully buffing a dark grey SUV door with a microfiber towel" width="1200" height="900" loading="lazy" decoding="async">
+              <figcaption>Hand Buffing &amp; Care</figcaption>
+            </figure>
+            <figure class="gallery-slide">
+              <img src="images/polish-before.webp" alt="Car paint surface ready for careful correction and detailing" width="1280" height="720" loading="lazy" decoding="async">
+              <figcaption>Surface Inspection</figcaption>
+            </figure>
+          </div>
+          <div class="gallery-dots" role="group" aria-label="Gallery slide indicators">
+            <button class="gallery-dot is-active" type="button" data-gallery-index="0" aria-label="Show slide 1 of 6" aria-current="true"></button>
+            <button class="gallery-dot" type="button" data-gallery-index="1" aria-label="Show slide 2 of 6"></button>
+            <button class="gallery-dot" type="button" data-gallery-index="2" aria-label="Show slide 3 of 6"></button>
+            <button class="gallery-dot" type="button" data-gallery-index="3" aria-label="Show slide 4 of 6"></button>
+            <button class="gallery-dot" type="button" data-gallery-index="4" aria-label="Show slide 5 of 6"></button>
+            <button class="gallery-dot" type="button" data-gallery-index="5" aria-label="Show slide 6 of 6"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="reviews" aria-labelledby="reviews-heading">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Customer Feedback</p>
           <h2 id="reviews-heading">What customers say</h2>
-          <p class="section-sub" id="reviews-summary">Rated <strong>4.9 / 5</strong> on Google – here's a glimpse from the recent 5-star visits.</p>
+          <div class="reviews-meta">
+            <p class="section-sub rating-summary" id="reviews-summary">Rated <strong class="rating-score">4.9</strong> / 5</p>
+            <a class="btn btn-outline btn-sm rate-google-btn" href="https://maps.app.goo.gl/eE71NUG9s73z48Jb8" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.35 11.1H12v3.2h5.35c-.23 1.48-1.69 4.35-5.35 4.35a5.65 5.65 0 1 1 0-11.3c1.61 0 2.69.69 3.3 1.28l2.25-2.17C16.1 5.1 14.23 4.3 12 4.3a7.7 7.7 0 1 0 0 15.4c4.44 0 7.39-3.12 7.39-7.52 0-.5-.05-.89-.04-1.08z"></path>
+              </svg>
+              Rate Us on Google
+            </a>
+          </div>
         </div>
         <div class="reviews-grid" id="reviews-grid">
           <blockquote class="card review-card reveal">
@@ -615,7 +671,7 @@
     </section>
 
     <!-- Location, Hours & Contact -->
-    <section class="section" id="contact">
+    <section class="section section-muted" id="contact">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Location &amp; Contact</p>
@@ -631,7 +687,7 @@
               <dl class="info-list">
                 <div>
                   <dt>Address</dt>
-                  <dd>Near Sthiira Sports, Volagerekallahalli Main Road, Bengaluru, Karnataka - 562125</dd>
+                  <dd>Near Sthiira Sports, Volagerekallahalli Main Road, Bengaluru - 562125</dd>
                 </div>
                 <div>
                   <dt>Call</dt>
@@ -640,7 +696,7 @@
                 <div>
                   <dt>Business Hours</dt>
                   <dd>
-                    Mon to Sun | 8:00 A.M. - 8:00 P.M.
+                    Mon - Sun | 8:00 A.M. - 8:00 P.M.
                   </dd>
                 </div>
               </dl>
@@ -671,7 +727,7 @@
             </p>
             <ul class="feature-list">
               <li>Share your vehicle model &amp; preferred package.</li>
-              <li>Pick a convenient time (Mon to Sun | 8:00 A.M. - 8:00 P.M.).</li>
+              <li>Pick a convenient time.</li>
               <li>Get instant confirmation from our team.</li>
             </ul>
             <div class="whatsapp-actions">
@@ -724,7 +780,8 @@
         <ul class="footer-links">
           <li><a href="#home">Home</a></li>
           <li><a href="#services">Services</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -732,9 +789,9 @@
       <div>
         <h3>Contact &amp; Hours</h3>
         <ul class="footer-links">
-          <li>Near Sthiira Sports, Volagerekallahalli Main Road, Bengaluru, Karnataka - 562125</li>
+          <li>Near Sthiira Sports, Volagerekallahalli Main Road, Bengaluru - 562125</li>
           <li><a href="tel:+919980434545">+91 99804 34545</a></li>
-          <li>Mon to Sun | 8:00 A.M. – 8:00 P.M.</li>
+          <li>Mon - Sun | 8:00 A.M. – 8:00 P.M.</li>
         </ul>
       </div>
 
